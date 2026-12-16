@@ -1,0 +1,647 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Resumidor de textos online gratis: resumir texto al instante</title>
+<meta name="description" content="Resumidor de textos online gratis: pega cualquier texto y obtén sus frases clave en tu navegador. Elige corto, medio o largo. Sin registro y sin subir nada.">
+<link rel="canonical" href="https://summarytext.app/es/resumidor-de-textos/">
+<link rel="alternate" hreflang="en" href="https://summarytext.app/summarizer/"><link rel="alternate" hreflang="de" href="https://summarytext.app/de/text-zusammenfassen/"><link rel="alternate" hreflang="es" href="https://summarytext.app/es/resumidor-de-textos/"><link rel="alternate" hreflang="fr" href="https://summarytext.app/fr/resumer-un-texte/"><link rel="alternate" hreflang="tr" href="https://summarytext.app/tr/metin-ozetleme/"><link rel="alternate" hreflang="pt" href="https://summarytext.app/pt/resumir-texto/"><link rel="alternate" hreflang="it" href="https://summarytext.app/it/riassunto-testo/"><link rel="alternate" hreflang="ja" href="https://summarytext.app/ja/summarizer/"><link rel="alternate" hreflang="x-default" href="https://summarytext.app/summarizer/">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="apple-itunes-app" content="app-id=6737719503">
+<meta name="theme-color" content="#ffffff">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Text Summary">
+<meta property="og:url" content="https://summarytext.app/es/resumidor-de-textos/">
+<meta property="og:title" content="Resumidor de textos online gratis: resumir texto al instante">
+<meta property="og:description" content="Resumidor de textos online gratis: pega cualquier texto y obtén sus frases clave en tu navegador. Elige corto, medio o largo. Sin registro y sin subir nada.">
+<meta property="og:image" content="https://summarytext.app/assets/img/og.jpg">
+<meta property="og:locale" content="es_ES">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Resumidor de textos online gratis: resumir texto al instante">
+<meta name="twitter:description" content="Resumidor de textos online gratis: pega cualquier texto y obtén sus frases clave en tu navegador. Elige corto, medio o largo. Sin registro y sin subir nada.">
+<meta name="twitter:image" content="https://summarytext.app/assets/img/og.jpg">
+<link rel="icon" href="/assets/img/icon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="/assets/img/icon-180.png">
+<link rel="manifest" href="/manifest.json">
+
+<style>:root {
+  --brand: #2563eb;
+  --brand-2: #6366f1;
+  --ink: #111827;
+  --muted: #4b5563;
+  --line: #e5e7eb;
+  --soft: #eff6ff;
+  --radius: 18px;
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; }
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  color: var(--ink); background: #fff; line-height: 1.6; font-size: 17px;
+}
+img { max-width: 100%; height: auto; display: block; }
+a { color: var(--brand); }
+.wrap { max-width: 1120px; margin: 0 auto; padding: 0 20px; }
+.narrow { max-width: 760px; }
+
+/* header */
+.top { position: sticky; top: 0; z-index: 50; background: rgba(255,255,255,.92); backdrop-filter: saturate(1.4) blur(12px); -webkit-backdrop-filter: saturate(1.4) blur(12px); border-bottom: 1px solid var(--line); }
+.top .wrap { display: flex; align-items: center; gap: 16px; height: 60px; }
+.brand { white-space: nowrap; display: flex; align-items: center; gap: 10px; font-weight: 700; color: var(--ink); text-decoration: none; font-size: 1.05rem; }
+.brand img { width: 32px; height: 32px; border-radius: 8px; }
+.top nav { margin-left: auto; display: flex; gap: 20px; align-items: center; }
+.top nav a { color: var(--ink); text-decoration: none; font-size: .95rem; font-weight: 500; }
+.top nav a:hover { color: var(--brand); }
+.top .get { white-space: nowrap; background: var(--ink); color: #fff !important; padding: 8px 14px; border-radius: 999px; }
+.lang { font-size: .9rem; border: 1px solid var(--line); border-radius: 8px; padding: 4px 6px; background: #fff; color: var(--ink); }
+@media (max-width: 760px) { .top nav .hide-sm, .top .lang { display: none; } .top nav { gap: 10px; } .top .get { padding: 7px 12px; font-size: .9rem; } }
+
+/* hero */
+.hero { background: radial-gradient(1200px 500px at 10% -10%, #dbeafe 0, transparent 60%), radial-gradient(900px 500px at 100% 0, #fef3c7 0, transparent 60%); padding: 40px 0 56px; }
+.hero .wrap { display: grid; grid-template-columns: 1.1fr .9fr; gap: 48px; align-items: center; }
+.eyebrow { display: inline-flex; align-items: center; gap: 8px; font-size: .9rem; font-weight: 600; color: var(--ink); background: #fff; border: 1px solid var(--line); border-radius: 999px; padding: 5px 12px; text-decoration: none; }
+.stars { color: #f59e0b; letter-spacing: 1px; }
+.hero h1 { font-size: clamp(2.1rem, 5vw, 3.4rem); line-height: 1.1; letter-spacing: -.02em; margin: 16px 0 14px; }
+.hero .sub { font-size: 1.15rem; color: var(--muted); max-width: 560px; }
+.ctas { display: flex; flex-wrap: wrap; gap: 14px; align-items: center; margin-top: 26px; }
+.badge img { height: 54px; width: auto; }
+.btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 54px; padding: 0 22px; border-radius: 12px; font-weight: 600; font-size: 1rem; text-decoration: none; border: 0; cursor: pointer; font-family: inherit; }
+.btn-primary { background: linear-gradient(135deg, var(--brand), var(--brand-2)); color: #fff; box-shadow: 0 8px 24px rgba(124,58,237,.3); }
+.btn-ghost { background: #fff; color: var(--ink); border: 1px solid var(--line); }
+.btn:disabled { opacity: .5; cursor: default; }
+.compat { margin-top: 14px; font-size: .88rem; color: var(--muted); }
+.qr { display: none; align-items: center; gap: 12px; margin-top: 22px; font-size: .88rem; color: var(--muted); }
+.qr img { width: 84px; height: 84px; border: 1px solid var(--line); border-radius: 10px; background: #fff; }
+@media (min-width: 900px) and (hover: hover) { .qr { display: flex; } }
+@media (max-width: 860px) {
+  .hero { padding: 20px 0 40px; }
+  .hero .wrap { grid-template-columns: 1fr; gap: 28px; }
+  .hero .media { max-width: 420px; margin: 0 auto; width: 100%; }
+  .hero h1 { margin-top: 12px; }
+  .hero .sub { font-size: 1.02rem; }
+}
+
+/* sections */
+section { padding: 64px 0; }
+section.alt { background: var(--soft); }
+h2 { font-size: clamp(1.6rem, 3.4vw, 2.2rem); line-height: 1.2; letter-spacing: -.01em; margin-bottom: 14px; }
+h3 { font-size: 1.15rem; margin-bottom: 6px; }
+.lead { color: var(--muted); font-size: 1.08rem; max-width: 720px; margin-bottom: 28px; }
+.center { text-align: center; } .center .lead { margin-left: auto; margin-right: auto; }
+.grid3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+.grid2 { display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px; }
+@media (max-width: 860px) { .grid3, .grid2 { grid-template-columns: 1fr; } }
+.card { background: #fff; border: 1px solid var(--line); border-radius: var(--radius); padding: 22px; }
+.card p { color: var(--muted); }
+a.card { text-decoration: none; color: inherit; transition: border-color .2s, transform .2s; }
+a.card:hover { border-color: var(--brand); transform: translateY(-2px); }
+a.card .more { color: var(--brand); font-weight: 600; font-size: .95rem; margin-top: 8px; display: inline-block; }
+.num { width: 36px; height: 36px; border-radius: 50%; background: var(--ink); color: #fff; display: grid; place-items: center; font-weight: 700; margin-bottom: 12px; }
+.shots { display: flex; gap: 18px; overflow-x: auto; scroll-snap-type: x mandatory; padding: 6px 4px 14px; }
+.shots img:first-child { margin-left: auto; } .shots img:last-child { margin-right: auto; }
+.shots img { width: 230px; flex: 0 0 auto; border-radius: 26px; border: 1px solid var(--line); scroll-snap-align: center; box-shadow: 0 10px 30px rgba(17,24,39,.12); }
+.faq details { border-bottom: 1px solid var(--line); padding: 16px 0; }
+.faq summary { font-weight: 600; cursor: pointer; list-style: none; display: flex; justify-content: space-between; gap: 12px; }
+.faq summary::after { content: "+"; font-size: 1.3rem; line-height: 1; color: var(--brand); }
+.faq details[open] summary::after { content: "–"; }
+.faq details p { color: var(--muted); margin-top: 8px; }
+.cta-band { background: linear-gradient(135deg, #2e1065, #1d4ed8); color: #fff; border-radius: 24px; padding: 40px 28px; text-align: center; }
+.cta-band p { opacity: .85; margin-bottom: 20px; }
+.cta-band .ctas { justify-content: center; }
+.cta-band .btn-ghost { background: transparent; color: #fff; border-color: rgba(255,255,255,.4); }
+
+/* article pages */
+.article { padding: 36px 0 24px; }
+.crumbs { font-size: .88rem; color: var(--muted); margin-bottom: 14px; }
+.crumbs a { color: var(--muted); }
+.article h1 { font-size: clamp(1.9rem, 4.4vw, 2.7rem); line-height: 1.15; letter-spacing: -.02em; margin-bottom: 14px; }
+.article .intro { font-size: 1.15rem; color: var(--muted); }
+.prose h2 { margin-top: 40px; font-size: 1.6rem; }
+.prose h3 { margin-top: 22px; }
+.prose p, .prose ul, .prose ol { margin: 12px 0; }
+.prose ul, .prose ol { padding-left: 22px; }
+.prose li { margin: 6px 0; }
+.prose table { width: 100%; border-collapse: collapse; margin: 16px 0; font-size: .95rem; }
+.prose th, .prose td { text-align: left; padding: 10px; border-bottom: 1px solid var(--line); vertical-align: top; }
+.prose th { background: var(--soft); }
+.table-scroll { overflow-x: auto; }
+.inline-cta { display: flex; gap: 16px; align-items: center; flex-wrap: wrap; background: var(--soft); border: 1px solid var(--line); border-radius: var(--radius); padding: 18px 20px; margin: 28px 0; }
+.inline-cta p { flex: 1 1 260px; margin: 0; font-weight: 600; }
+.inline-cta .badge img { height: 46px; }
+
+/* footer */
+footer { border-top: 1px solid var(--line); padding: 36px 0 48px; font-size: .92rem; color: var(--muted); }
+footer .cols { display: flex; flex-wrap: wrap; gap: 28px 48px; justify-content: space-between; }
+footer ul { list-style: none; }
+footer li { margin: 6px 0; }
+footer a { color: var(--muted); text-decoration: none; }
+footer a:hover { color: var(--brand); }
+footer .h { font-weight: 700; color: var(--ink); margin-bottom: 6px; }
+
+/* sticky mobile CTA */
+.sticky-cta { position: fixed; left: 12px; right: 12px; bottom: calc(12px + env(safe-area-inset-bottom)); z-index: 60; display: none; }
+.sticky-cta a { width: 100%; }
+@media (max-width: 760px) { .sticky-cta.show { display: block; } body { padding-bottom: 80px; } }
+@media (prefers-reduced-motion: reduce) { * { transition: none !important; scroll-behavior: auto !important; } }
+
+/* hero phone + result chips */
+.phone { position: relative; max-width: 300px; margin: 0 auto; }
+.phone img { border-radius: 34px; border: 8px solid #0f172a; box-shadow: 0 30px 70px rgba(15,23,42,.28); }
+.chips { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 18px; }
+.chip { font-size: .82rem; font-weight: 700; padding: 4px 11px; border-radius: 999px; }
+.chip.real { background: #dcfce7; color: #1d4ed8; } .chip.preal { background: #ecfccb; color: #3f6212; }
+.chip.unc { background: #f1f5f9; color: #334155; } .chip.pfake { background: #ffedd5; color: #9a3412; } .chip.fake { background: #fee2e2; color: #991b1b; }
+.alias { font-size: .95rem; color: var(--muted); margin-top: -4px; }
+.alias b { color: var(--ink); }
+
+/* example results */
+.examples { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; }
+.examples figure { background: #fff; border: 1px solid var(--line); border-radius: var(--radius); padding: 14px; }
+.examples img { border-radius: 16px; object-fit: cover; object-position: center 33%; height: 470px; width: 100%; }
+.examples figcaption { margin-top: 12px; font-size: .92rem; color: var(--muted); }
+.examples figcaption b { display: block; color: var(--ink); margin-bottom: 4px; }
+@media (max-width: 860px) { .examples { grid-template-columns: 1fr; } .examples img { height: 460px; } }
+
+/* brand hub cards */
+.brands { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; }
+.brands a { display: block; background: #fff; border: 1px solid var(--line); border-radius: 14px; padding: 16px; text-decoration: none; color: var(--ink); font-weight: 700; transition: border-color .2s, transform .2s; }
+.brands a span { display: block; font-weight: 400; font-size: .88rem; color: var(--muted); margin-top: 4px; }
+.brands a:hover { border-color: var(--brand); transform: translateY(-2px); }
+@media (max-width: 860px) { .brands { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 600px) { .brands { grid-template-columns: 1fr; } .brands a { padding: 14px 16px; } }
+
+/* checkpoint list in guides */
+.checks { list-style: none; padding: 0 !important; counter-reset: c; }
+.checks li { counter-increment: c; position: relative; padding: 14px 16px 14px 58px; border: 1px solid var(--line); border-radius: 14px; margin: 12px 0 !important; background: #fff; }
+.checks li::before { content: counter(c); position: absolute; left: 16px; top: 14px; width: 28px; height: 28px; border-radius: 50%; background: var(--brand); color: #fff; font-weight: 700; display: grid; place-items: center; font-size: .9rem; }
+.checks li b { display: block; }
+.note-box { background: #fffbeb; border: 1px solid #fde68a; border-radius: 14px; padding: 14px 16px; margin: 20px 0; font-size: .95rem; }
+.guide-shot { display: grid; grid-template-columns: 220px 1fr; gap: 20px; align-items: center; background: var(--soft); border-radius: var(--radius); padding: 18px; margin: 24px 0; }
+.guide-shot img { border-radius: 18px; border: 1px solid var(--line); }
+.guide-shot p { margin: 0 0 12px !important; }
+@media (max-width: 600px) { .guide-shot { grid-template-columns: 1fr; } .guide-shot img { max-width: 180px; margin: 0 auto; } .guide-shot div { text-align: center; } .guide-shot .badge { display: inline-block; } }
+
+/* free pre-check tool */
+.tool { background: #fff; border: 1px solid var(--line); border-radius: 24px; padding: 22px; box-shadow: 0 16px 40px rgba(15,23,42,.08); }
+.tool h3 { font-size: 1.2rem; }
+.tool .seg { display: grid; grid-template-columns: repeat(3, 1fr); background: var(--soft); border-radius: 12px; padding: 4px; gap: 4px; margin: 14px 0 6px; }
+.tool .seg button { border: 0; background: transparent; padding: 10px 6px; border-radius: 9px; font: inherit; font-size: .92rem; font-weight: 600; color: var(--muted); cursor: pointer; }
+.tool .seg button[aria-pressed="true"] { background: #fff; color: var(--ink); box-shadow: 0 1px 4px rgba(0,0,0,.12); }
+.q { border-bottom: 1px solid var(--line); padding: 14px 0; }
+.q p { font-weight: 600; margin-bottom: 8px; }
+.q .opts { display: flex; flex-wrap: wrap; gap: 8px; }
+.q .opts button { border: 1px solid var(--line); background: #fff; border-radius: 999px; padding: 8px 14px; font: inherit; font-size: .9rem; cursor: pointer; min-height: 40px; }
+.q .opts button[aria-pressed="true"] { background: var(--ink); color: #fff; border-color: var(--ink); }
+.result { margin-top: 18px; border-radius: 16px; padding: 18px; background: var(--soft); }
+.result .lvl { font-size: 1.25rem; font-weight: 800; }
+.result.low .lvl { color: #1d4ed8; } .result.mid .lvl { color: #b45309; } .result.high .lvl { color: #b91c1c; }
+.result ul { margin: 10px 0 0 20px; font-size: .95rem; }
+.meter { height: 10px; border-radius: 10px; background: #e2e8f0; overflow: hidden; margin: 10px 0; }
+.meter i { display: block; height: 100%; width: 0; transition: width .3s; background: #16a34a; }
+.result.mid .meter i { background: #f59e0b; } .result.high .meter i { background: #dc2626; }
+.upsell { margin-top: 16px; padding: 18px; border-radius: 16px; background: linear-gradient(135deg, #dbeafe, #fef3c7); }
+.upsell strong { display: block; font-size: 1.1rem; }
+.upsell p { font-size: .92rem; color: var(--muted); margin: 4px 0 12px; }
+.qr-mini { display: none; align-items: center; gap: 10px; margin-top: 12px; font-size: .82rem; color: var(--muted); }
+.qr-mini img { width: 72px; height: 72px; background: #fff; border-radius: 8px; }
+@media (min-width: 900px) and (hover: hover) { .qr-mini { display: flex; } }
+.dc { display: flex; gap: 10px; flex-wrap: wrap; margin-top: 12px; }
+.dc input { flex: 1 1 180px; min-height: 50px; font: inherit; font-size: 1.1rem; letter-spacing: .08em; text-transform: uppercase; padding: 0 14px; border: 1px solid var(--line); border-radius: 12px; }
+.dc-out { margin-top: 12px; font-size: .98rem; min-height: 1.5em; }
+.tools2 { display: grid; grid-template-columns: 1.3fr .7fr; gap: 22px; align-items: start; }
+@media (max-width: 860px) { .tools2 { grid-template-columns: 1fr; } }
+[hidden] { display: none !important; }
+.badge { display: inline-block; }
+.rating-card { display: flex; gap: 18px; align-items: center; }
+.rating-card .big { font-size: 2.6rem; font-weight: 800; line-height: 1; white-space: nowrap; }
+.rating-card .big .stars { font-size: 1.6rem; margin-left: 4px; }
+.rating-card p { margin: 2px 0 0; }
+.chk { display: flex; gap: 8px; align-items: center; font-size: .92rem; margin: 12px 0 8px; }
+.msg { width: 100%; font: inherit; font-size: .92rem; line-height: 1.5; padding: 12px; border: 1px solid var(--line); border-radius: 12px; background: var(--soft); resize: vertical; }
+.pf { display: grid; gap: 12px; margin-top: 12px; }
+.pf label { display: grid; gap: 6px; font-size: .92rem; font-weight: 600; }
+.pf input, .pf select { min-height: 48px; font: inherit; font-size: 1rem; padding: 0 12px; border: 1px solid var(--line); border-radius: 12px; background: #fff; }
+.tools2 { grid-template-columns: 1fr 1fr; }
+@media (max-width: 860px) { .tools2 { grid-template-columns: 1fr; } }
+table.verdicts { width: 100%; border-collapse: collapse; }
+table.verdicts th, table.verdicts td { text-align: left; padding: 14px 12px; border-bottom: 1px solid var(--line); vertical-align: middle; }
+table.verdicts th { font-size: .85rem; text-transform: uppercase; letter-spacing: .04em; color: var(--muted); }
+table.verdicts td:first-child { white-space: nowrap; width: 1%; }
+
+/* halal status chips and ingredient tables */
+.chip.st-ok { background: #dcfce7; color: #1d4ed8; } .chip.st-mid { background: #fef3c7; color: #92400e; } .chip.st-bad { background: #fee2e2; color: #991b1b; }
+.itable { width: 100%; border-collapse: collapse; background: #fff; border-radius: 14px; overflow: hidden; font-size: .95rem; }
+.itable th, .itable td { text-align: start; padding: 12px; border-bottom: 1px solid var(--line); vertical-align: top; }
+.itable th { background: var(--soft); font-size: .8rem; text-transform: uppercase; letter-spacing: .04em; color: var(--muted); }
+.itable td.code { font-weight: 700; white-space: nowrap; }
+.itable td:nth-child(3) { white-space: nowrap; }
+.itable td:nth-child(4) { color: var(--muted); font-size: .9rem; }
+@media (max-width: 700px) {
+  .itable thead { display: none; }
+  .itable tr { display: grid; grid-template-columns: auto 1fr; gap: 4px 10px; padding: 12px; border-bottom: 1px solid var(--line); }
+  .itable td { border: 0; padding: 0; }
+  .itable td:nth-child(3) { grid-column: 1 / -1; } .itable td:nth-child(4) { grid-column: 1 / -1; }
+}
+.fbar { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 14px; }
+.fbar input { flex: 1 1 220px; min-height: 46px; font: inherit; padding: 0 14px; border: 1px solid var(--line); border-radius: 12px; }
+.seg3 { display: flex; flex-wrap: wrap; gap: 6px; }
+.seg3 button { border: 1px solid var(--line); background: #fff; border-radius: 999px; padding: 8px 14px; font: inherit; font-size: .9rem; cursor: pointer; min-height: 44px; }
+.seg3 button[aria-pressed="true"] { background: var(--ink); color: #fff; border-color: var(--ink); }
+.hits { list-style: none; margin: 0 !important; padding: 0; }
+.hits li { padding: 10px 0; border-top: 1px solid rgba(0,0,0,.06); }
+.hits .why { color: var(--muted); font-size: .9rem; }
+.result.low .lvl { color: #1d4ed8; }
+p.note-box { display: block; }
+
+/* right-to-left (Arabic) */
+[dir="rtl"] .top nav { margin-left: 0; margin-right: auto; }
+[dir="rtl"] .prose ul, [dir="rtl"] .prose ol { padding-left: 0; padding-right: 22px; }
+[dir="rtl"] .checks li { padding: 14px 58px 14px 16px; }
+[dir="rtl"] .checks li::before { left: auto; right: 16px; }
+[dir="rtl"] .faq summary::after { margin-right: auto; }
+[dir="rtl"] body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Tahoma, "Geeza Pro", sans-serif; }
+
+/* garden design additions */
+.grid4 { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; }
+@media (max-width: 960px) { .grid4 { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 560px) { .grid4 { grid-template-columns: 1fr; } }
+.tcard .ic { font-size: 1.8rem; display: block; margin-bottom: 6px; }
+.tcard p { font-size: .92rem; }
+.sgrid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; }
+@media (max-width: 860px) { .sgrid { grid-template-columns: repeat(3, 1fr); } }
+@media (max-width: 560px) { .sgrid { grid-template-columns: 1fr 1fr; gap: 10px; } }
+.scard { display: block; position: relative; border-radius: 16px; overflow: hidden; text-decoration: none; aspect-ratio: 1; background: #e5e7eb; }
+.scard img { width: 100%; height: 100%; object-fit: cover; transition: transform .3s; }
+.scard:hover img { transform: scale(1.04); }
+.scard span { position: absolute; left: 0; right: 0; bottom: 0; padding: 28px 12px 10px; color: #fff; font-weight: 700; font-size: .98rem; background: linear-gradient(transparent, rgba(0,0,0,.72)); }
+.ba { display: grid; grid-template-columns: 1.35fr 1fr; gap: 14px; align-items: stretch; margin-bottom: 24px; }
+.ba figure { position: relative; margin: 0; border-radius: 16px; overflow: hidden; background: #e5e7eb; }
+.ba img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.ba figcaption { position: absolute; left: 10px; top: 10px; background: rgba(15,23,42,.78); color: #fff; font-size: .82rem; font-weight: 700; padding: 4px 10px; border-radius: 999px; }
+.ba-before figcaption { background: #fff; color: var(--ink); }
+.ba-after { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+.ba-after figure:first-child { grid-column: 1 / -1; aspect-ratio: 2 / 1; }
+.ba-after figure { aspect-ratio: 1; }
+@media (max-width: 860px) { .ba { grid-template-columns: 1fr; } .ba-before { aspect-ratio: 2.07; } .ba-after { grid-template-columns: 1fr 1fr 1fr; } .ba-after figure:first-child { grid-column: auto; aspect-ratio: 1; } .ba-after figcaption { font-size: .7rem; left: 6px; top: 6px; padding: 3px 7px; } }
+.quiz-band { display: flex; gap: 20px; align-items: center; justify-content: space-between; flex-wrap: wrap; background: linear-gradient(135deg, #dbeafe, #fef3c7); border-radius: 24px; padding: 28px; }
+.quiz-band p { color: var(--muted); }
+.with-hero { display: grid; grid-template-columns: 1fr 200px; gap: 24px; align-items: center; }
+.art-hero { width: 200px; height: 200px; object-fit: cover; border-radius: 20px; box-shadow: 0 12px 30px rgba(15,23,42,.15); }
+@media (max-width: 640px) { .with-hero { grid-template-columns: 1fr 92px; gap: 14px; align-items: start; } .art-hero { width: 92px; height: 92px; border-radius: 16px; margin-top: 34px; } }
+.facts { background: #fff; border: 1px solid var(--line); border-radius: 18px; padding: 20px 22px; }
+.facts h2 { font-size: 1.2rem; margin-bottom: 10px; }
+.facts dl { display: grid; grid-template-columns: 170px 1fr; gap: 8px 16px; font-size: .95rem; }
+.facts dt { font-weight: 700; } .facts dd { color: var(--muted); }
+@media (max-width: 560px) { .facts dl { grid-template-columns: 1fr; } .facts dd { margin-bottom: 8px; } }
+.seg2 { display: grid; grid-template-columns: 1fr 1fr; background: var(--soft); border-radius: 12px; padding: 4px; gap: 4px; }
+.seg2 button { border: 0; background: transparent; padding: 10px 6px; border-radius: 9px; font: inherit; font-size: .92rem; font-weight: 600; color: var(--muted); cursor: pointer; min-height: 44px; }
+.seg2 button[aria-pressed="true"] { background: #fff; color: var(--ink); box-shadow: 0 1px 4px rgba(0,0,0,.12); }
+.calc .pf { grid-template-columns: 1fr 1fr; }
+@media (max-width: 480px) { .calc .pf { grid-template-columns: 1fr; } }
+.calc .unit { color: var(--muted); font-weight: 400; }
+.calc .result { display: grid; grid-template-columns: repeat(auto-fit, minmax(130px, 1fr)); gap: 12px; }
+.calc .result div { background: #fff; border-radius: 12px; padding: 12px; }
+.calc .result b { display: block; font-size: 1.5rem; color: #1d4ed8; line-height: 1.2; }
+.calc .result small { color: var(--muted); font-size: .85rem; }
+fieldset.q { border: 0; border-bottom: 1px solid var(--line); padding: 14px 0; margin: 0; }
+fieldset.q legend { font-weight: 700; margin-bottom: 10px; padding: 0; }
+.q .opts label { display: inline-flex; }
+.q .opts input { position: absolute; opacity: 0; pointer-events: none; }
+.q .opts span { border: 1px solid var(--line); background: #fff; border-radius: 999px; padding: 8px 14px; font-size: .92rem; cursor: pointer; min-height: 40px; display: inline-flex; align-items: center; }
+.q .opts input:checked + span { background: var(--ink); color: #fff; border-color: var(--ink); }
+.q .opts input:focus-visible + span { outline: 2px solid var(--brand); }
+.quiz-out { margin-top: 18px; display: grid; grid-template-columns: 160px 1fr; gap: 18px; align-items: center; background: var(--soft); border-radius: 16px; padding: 16px; }
+.quiz-out img { width: 160px; height: 160px; object-fit: cover; border-radius: 14px; }
+.quiz-out .lvl { font-size: 1.5rem; font-weight: 800; color: #1d4ed8; }
+@media (max-width: 520px) { .quiz-out { grid-template-columns: 1fr; } .quiz-out img { width: 100%; height: 200px; } }
+.quiz-out[hidden] { display: none; }
+@media (max-width: 560px) { .calc .result { grid-template-columns: 1fr 1fr; } .calc .result b { font-size: 1.25rem; } }
+.scard.noimg { aspect-ratio: auto; background: var(--soft); }
+.results { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; max-width: 760px; margin: 0 auto 24px; }
+.results figure { margin: 0; background: #fff; border: 1px solid var(--line); border-radius: var(--radius); padding: 12px; }
+.results img { border-radius: 14px; width: 100%; aspect-ratio: 3 / 4; object-fit: cover; }
+.results figcaption { margin-top: 10px; font-size: .9rem; color: var(--muted); }
+.results figcaption b { display: block; color: var(--ink); margin-bottom: 2px; }
+@media (max-width: 560px) { .results { gap: 10px; } .results figure { padding: 8px; } .results figcaption { font-size: .8rem; } }
+.quiz-band.b2 { background: linear-gradient(135deg, #dbeafe, #e0e7ff); }
+.grid2 > .quiz-band { flex-direction: column; align-items: flex-start; justify-content: space-between; }
+.face-f small { font-weight: 400; color: var(--muted); font-size: .8rem; }
+.face-f { grid-template-columns: 1fr 1fr; }
+@media (max-width: 480px) { .face-f { grid-template-columns: 1fr; } }
+.ut-out .tags { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; }
+.ut-out .tags a { background: #fff; border: 1px solid var(--line); border-radius: 999px; padding: 6px 12px; text-decoration: none; font-weight: 600; font-size: .9rem; }
+.fbest { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 8px; }
+.fbest a { display: inline-flex; align-items: center; gap: 6px; background: #fff; border: 1px solid var(--line); border-radius: 999px; padding: 4px 12px 4px 4px; text-decoration: none; font-size: .88rem; font-weight: 600; }
+.fbest img { width: 28px; height: 28px; border-radius: 50%; object-fit: cover; }
+.fbest a.t { padding-left: 12px; }
+
+/* insect identifier */
+.sl { display: inline-block; font-size: .78rem; font-weight: 700; padding: 3px 10px; border-radius: 999px; white-space: nowrap; vertical-align: middle; }
+.sl-beneficial { background: #dcfce7; color: #1d4ed8; } .sl-harmless { background: #dbeafe; color: #075985; }
+.sl-pest { background: #fef3c7; color: #92400e; } .sl-harmful { background: #fee2e2; color: #b91c1c; }
+.sl-dangerous { background: #b91c1c; color: #fff; }
+.hero-chips { margin-top: 16px; }
+.bgrid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; }
+@media (max-width: 960px) { .bgrid { grid-template-columns: repeat(3, 1fr); } }
+@media (max-width: 700px) { .bgrid { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 420px) { .bgrid { grid-template-columns: 1fr; } }
+.bcard { display: flex; gap: 12px; align-items: center; background: #fff; border: 1px solid var(--line); border-radius: 14px; padding: 12px; text-decoration: none; color: var(--ink); transition: border-color .2s, transform .2s; }
+.bcard:hover { border-color: var(--brand); transform: translateY(-2px); }
+.bcard img, .bcard .ic { width: 56px; height: 56px; border-radius: 12px; object-fit: cover; flex: 0 0 56px; }
+.bcard .ic { display: grid; place-items: center; background: var(--soft); font-style: normal; font-size: 1.6rem; }
+.bcard > span { display: flex; flex-direction: column; align-items: flex-start; gap: 3px; min-width: 0; }
+.bcard b { font-size: .98rem; line-height: 1.25; }
+.bcard em { font-size: .8rem; color: var(--muted); }
+.wgrid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin-top: 18px; }
+@media (max-width: 700px) { .wgrid { grid-template-columns: 1fr 1fr; } }
+.wtile { display: flex; align-items: center; gap: 10px; background: #fff; border: 1px solid var(--line); border-radius: 14px; padding: 14px; text-decoration: none; color: var(--ink); font-weight: 600; font-size: .95rem; }
+.wtile:hover { border-color: var(--brand); }
+.wtile i { font-style: normal; font-size: 1.5rem; }
+.real { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+.real figure { margin: 0; background: #fff; border: 1px solid var(--line); border-radius: var(--radius); padding: 12px; }
+.real img { border-radius: 16px; width: 100%; aspect-ratio: 9 / 13; object-fit: cover; object-position: top; }
+.real figcaption { margin-top: 10px; font-size: .9rem; color: var(--muted); }
+.real figcaption p { margin-top: 6px; }
+.sb { display: inline-block; font-size: .78rem; font-weight: 700; padding: 3px 10px; border-radius: 999px; background: #e5e7eb; color: var(--ink); }
+.sb-good { background: #34c759; color: #fff; } .sb-harm { background: #ff3b30; color: #fff; }
+@media (max-width: 860px) { .real { grid-template-columns: 1fr; max-width: 420px; margin: 0 auto; } }
+.slegs { display: grid; grid-template-columns: repeat(5, 1fr); gap: 12px; }
+.sleg { background: #fff; border: 1px solid var(--line); border-radius: 14px; padding: 14px; }
+.sleg p { color: var(--muted); font-size: .9rem; margin-top: 8px; }
+@media (max-width: 900px) { .slegs { grid-template-columns: 1fr 1fr; } }
+.gdesc { font-size: .95rem; font-weight: 400; color: var(--muted); margin-left: 6px; }
+.facts dd small { color: var(--muted); margin-left: 6px; }
+.seen { display: flex; gap: 12px; align-items: center; margin-top: 14px; padding-top: 14px; border-top: 1px solid var(--line); font-size: .88rem; color: var(--muted); }
+.seen img { width: 64px; height: 64px; border-radius: 12px; object-fit: cover; }
+.bug-out { margin-top: 18px; background: var(--soft); border-radius: 16px; padding: 16px; }
+.bug-out .lvl { font-size: 1.2rem; font-weight: 800; color: #1d4ed8; margin-bottom: 10px; }
+.bug-out .bgrid { grid-template-columns: 1fr 1fr; }
+@media (max-width: 520px) { .bug-out .bgrid { grid-template-columns: 1fr; } }
+
+/* headshot maker */
+.ba2 { display: grid; grid-template-columns: 1fr auto 1.4fr; gap: 18px; align-items: center; }
+.ba2 figure { margin: 0; position: relative; }
+.ba2 img { border-radius: 18px; width: 100%; aspect-ratio: 1; object-fit: cover; }
+.ba2 figcaption, .bgcard figcaption { position: absolute; left: 10px; top: 10px; background: rgba(15,23,42,.8); color: #fff; font-size: .82rem; font-weight: 700; padding: 4px 10px; border-radius: 999px; }
+.ba2 .arrow { font-size: 2rem; color: var(--brand); }
+.afters { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+.bgcard { position: relative; margin: 0; display: block; }
+.bgcard img { border-radius: 16px; width: 100%; aspect-ratio: 1; object-fit: cover; }
+a.bgcard figcaption { background: #fff; color: var(--ink); }
+@media (max-width: 760px) { .ba2 { grid-template-columns: 1fr; } .ba2 .arrow { transform: rotate(90deg); text-align: center; } }
+.bggrid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; }
+@media (max-width: 760px) { .bggrid { grid-template-columns: 1fr 1fr; } }
+.ucards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
+@media (max-width: 860px) { .ucards { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 480px) { .ucards { grid-template-columns: 1fr; } }
+.ucards a { display: flex; gap: 12px; align-items: center; background: #fff; border: 1px solid var(--line); border-radius: 14px; padding: 10px; text-decoration: none; color: var(--ink); font-weight: 700; }
+.ucards a:hover { border-color: var(--brand); }
+.ucards img { width: 56px; height: 56px; border-radius: 10px; object-fit: cover; object-position: center 20%; flex: 0 0 56px; }
+.ucards span span { display: block; font-weight: 400; font-size: .85rem; color: var(--muted); margin-top: 2px; }
+.cropper .stage { position: relative; background: #0f172a; border-radius: 16px; overflow: hidden; touch-action: none; margin: 14px auto 0; max-width: 520px; cursor: grab; user-select: none; }
+.cropper canvas { display: block; width: 100%; height: auto; }
+.cropper .empty { position: absolute; inset: 0; display: grid; place-items: center; color: #cbd5e1; font-weight: 600; }
+.cropper .row { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin-top: 14px; }
+.cropper input[type=range] { flex: 1 1 200px; }
+.cropper select { min-height: 46px; font: inherit; padding: 0 10px; border: 1px solid var(--line); border-radius: 12px; background: #fff; flex: 1 1 260px; }
+.filebtn { position: relative; overflow: hidden; }
+.filebtn input { position: absolute; inset: 0; opacity: 0; cursor: pointer; }
+.score { font-size: 2.6rem; font-weight: 800; color: var(--brand); line-height: 1; }
+.chk-out ul { margin: 10px 0 0 20px; }
+.chk-out li { margin: 6px 0; }
+.chk-q { display: flex; justify-content: space-between; gap: 12px; align-items: center; border-bottom: 1px solid var(--line); padding: 12px 0; }
+.chk-q p { margin: 0; font-weight: 600; }
+.chk-q .yn { display: flex; gap: 6px; flex: 0 0 auto; }
+.chk-q label span { border: 1px solid var(--line); border-radius: 999px; padding: 8px 14px; display: inline-block; cursor: pointer; min-width: 56px; text-align: center; }
+.chk-q input { position: absolute; opacity: 0; }
+.chk-q input:checked + span { background: var(--ink); color: #fff; border-color: var(--ink); }
+@media (max-width: 520px) { .chk-q { flex-direction: column; align-items: flex-start; } }
+.ba-hero { grid-template-columns: 1fr auto 1fr !important; }
+.ba-hero .arrow { transform: none !important; }
+
+/* fashion try-on */
+.ft-hero { position: relative; max-width: 460px; margin: 0 auto; padding-left: 90px; }
+.ft-hero figure { margin: 0; position: relative; }
+.ft-hero img { display: block; width: 100%; height: auto; border-radius: 18px; box-shadow: 0 18px 50px rgba(76,5,25,.18); }
+.ft-hero .ft-a { position: absolute; left: 0; bottom: 24px; width: 150px; z-index: 2; border: 4px solid #fff; border-radius: 18px; background: #fff; }
+.ft-hero .ft-a img { border-radius: 14px; box-shadow: none; }
+.ft-hero figcaption { position: absolute; left: 10px; top: 10px; background: rgba(255,255,255,.92); color: var(--ink); font-size: .75rem; font-weight: 700; padding: 3px 9px; border-radius: 999px; }
+.exgrid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; margin-top: 24px; }
+.ex { background: #fff; border-radius: 18px; padding: 14px; box-shadow: 0 6px 24px rgba(0,0,0,.06); display: flex; flex-direction: column; align-items: center; }
+.ex-in { display: flex; align-items: center; gap: 8px; width: 100%; }
+.ex-in figure { flex: 1; margin: 0; }
+.ex-in img { width: 100%; height: 130px; object-fit: contain; background: var(--soft); border-radius: 12px; }
+.ex figcaption { font-size: .75rem; color: var(--muted); text-align: center; margin-top: 4px; }
+.ex .plus, .ex .eq { font-size: 1.3rem; font-weight: 800; color: var(--brand); }
+.ex .eq { margin: 4px 0; }
+.ex-out { margin: 0; width: 100%; }
+.ex-out img { width: 100%; aspect-ratio: 887/1042; object-fit: cover; border-radius: 12px; }
+.ex-out figcaption { font-weight: 700; color: var(--ink); }
+.szrow { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
+.szrow label { display: flex; flex-direction: column; gap: 6px; font-size: .85rem; font-weight: 700; color: var(--muted); }
+.szrow select { font: inherit; font-size: 1rem; padding: 10px; border-radius: 10px; border: 1px solid #e5e7eb; background: #fff; color: var(--ink); }
+.szout { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 18px; }
+.szout div { flex: 1; min-width: 90px; background: #fff; border: 1px solid #e5e7eb; border-radius: 12px; padding: 10px; text-align: center; }
+.szout div.on { border-color: var(--brand); background: var(--soft); }
+.szout span { display: block; font-size: .75rem; color: var(--muted); }
+.szout b { font-size: 1.5rem; }
+.sztable { overflow-x: auto; }
+.sztable table { width: 100%; border-collapse: collapse; font-size: .9rem; background: #fff; }
+.sztable th, .sztable td { padding: 7px 10px; border-bottom: 1px solid #eee; text-align: center; }
+.sztable tr.hl td { background: var(--soft); font-weight: 700; }
+@media (max-width: 820px) {
+  .exgrid { grid-template-columns: 1fr; max-width: 420px; margin-left: auto; margin-right: auto; }
+  .szrow { grid-template-columns: 1fr; }
+  .ft-hero { padding-left: 60px; max-width: 360px; }
+  .ft-hero .ft-a { width: 110px; }
+}
+.opts { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-top: 8px; }
+.opts label { display: block; cursor: pointer; }
+.opts input { position: absolute; opacity: 0; }
+.opts span { display: block; border: 1px solid #e5e7eb; background: #fff; border-radius: 12px; padding: 10px 12px; font-size: .95rem; height: 100%; }
+.opts input:checked + span { border-color: var(--brand); background: var(--soft); font-weight: 600; }
+.opts input:focus-visible + span { outline: 2px solid var(--brand); }
+.qres { display: flex; gap: 16px; align-items: flex-start; }
+.qres img { width: 120px; height: 120px; object-fit: cover; object-position: center 20%; border-radius: 14px; flex: 0 0 120px; }
+.qres .btn { margin-top: 10px; }
+@media (max-width: 560px) { .opts { grid-template-columns: 1fr; } .qres { flex-direction: column; } }
+.cbtns { display: grid; grid-template-columns: repeat(auto-fill, minmax(92px, 1fr)); gap: 8px; }
+.cbtn { font: inherit; font-size: .8rem; display: flex; flex-direction: column; align-items: center; gap: 4px; padding: 8px 4px; border: 1px solid #e5e7eb; border-radius: 12px; background: #fff; cursor: pointer; color: var(--ink); }
+.cbtn i, .sw i { display: block; width: 30px; height: 30px; border-radius: 50%; border: 1px solid rgba(0,0,0,.15); }
+.cbtn.on { border-color: var(--brand); background: var(--soft); font-weight: 700; }
+.cout { margin-top: 18px; }
+.cpane { display: flex; gap: 18px; align-items: flex-start; }
+.cpane[hidden] { display: none; }
+.cbig { width: 110px; height: 150px; border-radius: 16px; flex: 0 0 110px; border: 1px solid rgba(0,0,0,.12); }
+.cpane h3 { font-size: 1rem; margin: 4px 0 8px; }
+.sws { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 10px; }
+.sw { display: inline-flex; align-items: center; gap: 6px; font-size: .9rem; background: #fff; border: 1px solid #e5e7eb; border-radius: 999px; padding: 4px 12px 4px 4px; }
+.sw i { width: 24px; height: 24px; }
+@media (max-width: 560px) { .cbig { width: 70px; flex-basis: 70px; height: 110px; } }
+.opts { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-top: 8px; }
+.opts label { display: block; cursor: pointer; }
+.opts input { position: absolute; opacity: 0; }
+.opts span { display: block; border: 1px solid #e5e7eb; background: #fff; border-radius: 12px; padding: 10px 12px; font-size: .95rem; height: 100%; }
+.opts input:checked + span { border-color: var(--brand); background: var(--soft); font-weight: 600; }
+.opts input:focus-visible + span { outline: 2px solid var(--brand); }
+.qres { display: flex; gap: 16px; align-items: flex-start; }
+.qres img { width: 120px; height: 120px; object-fit: cover; object-position: center 20%; border-radius: 14px; flex: 0 0 120px; }
+.qres .btn { margin-top: 10px; }
+@media (max-width: 560px) { .opts { grid-template-columns: 1fr; } .qres { flex-direction: column; } }
+
+/* cloud identifier */
+.cl-hero { position: relative; display: grid; grid-template-columns: 1fr 1fr; gap: 12px; align-items: center; }
+.cl-hero .device { grid-row: span 2; max-width: none; }
+.cl-hero figure { margin: 0; position: relative; }
+.cl-hero figure img { border-radius: 18px; aspect-ratio: 1; object-fit: cover; box-shadow: 0 10px 26px rgba(8,47,73,.18); }
+.cl-hero figcaption { position: absolute; left: 8px; bottom: 8px; background: rgba(255,255,255,.9); border-radius: 999px; padding: 2px 10px; font-size: .78rem; font-weight: 600; }
+.facts { width: 100%; border-collapse: collapse; margin: 4px 0 0; font-size: .95rem; }
+.facts th { text-align: left; width: 34%; color: var(--muted); font-weight: 600; padding: 8px 10px 8px 0; vertical-align: top; border-bottom: 1px solid var(--line); }
+.facts td { padding: 8px 0; border-bottom: 1px solid var(--line); }
+.facts-box { background: var(--soft); border-radius: var(--radius); padding: 16px 20px; }
+.facts-box h2 { font-size: 1.1rem; margin: 0 0 6px; }
+.photo { margin: 0; }
+.photo img { width: 100%; max-height: 460px; object-fit: cover; border-radius: var(--radius); }
+.photo figcaption, .credit { font-size: .76rem; color: var(--muted); margin-top: 6px; }
+.photo figcaption a, .credit a { color: var(--muted); }
+.calc { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
+.calc label { display: flex; flex-direction: column; gap: 6px; font-weight: 600; font-size: .92rem; }
+.calc input, .calc select { font: inherit; padding: 10px 12px; border: 1px solid var(--line); border-radius: 12px; background: #fff; }
+.calc-out .big { font-size: 2rem; font-weight: 800; color: var(--brand); line-height: 1.2; }
+.ex-shots { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; margin-top: 22px; }
+.ex-shots figure { margin: 0; text-align: center; }
+.ex-shots .device { max-width: 240px; }
+.ex-shots figcaption { margin-top: 8px; font-weight: 600; font-size: .92rem; }
+.badges { display: flex; gap: 10px; flex-wrap: wrap; align-items: center; }
+@media (max-width: 760px) { .ex-shots { grid-template-columns: 1fr 1fr; } .calc { grid-template-columns: 1fr; } }
+
+.device { width: 100%; max-width: 300px; margin: 0 auto; background: #050505; }
+.device img { display: block; width: 100%; height: auto !important; aspect-ratio: 643 / 1393; border: 0 !important; box-shadow: none !important; object-fit: cover; }
+
+/* ===== realistic iPhone 15/16 Pro frame (overrides the flat frame above) ===== */
+.device { position: relative; padding: 3.3%; border-radius: 16.5% / 7.6%; background: #050505;
+  box-shadow: 0 0 0 1px #000, 0 0 0 2.5px #5f5d59, 0 0 0 3.5px #2b2a28, 0 0 0 4.5px #9a968f, 0 0 0 5.5px #3b3a37,
+    0 3px 4px 5px rgba(0,0,0,.22), 0 34px 70px -18px rgba(10,8,6,.55), 0 14px 30px -14px rgba(10,8,6,.4); }
+.device img { border-radius: 13.2% / 6.1% !important; }
+.device.small { padding: 3.3%; border-radius: 16.5% / 7.6%; }
+.device.small img { border-radius: 13.2% / 6.1% !important; }
+.device .btn-side { position: absolute; width: 3px; border-radius: 2px; background: linear-gradient(90deg, #2c2b29, #a19d96 45%, #45433f); }
+.device .btn-side.act { left: -8px; top: 17%; height: 3.6%; }
+.device .btn-side.vu { left: -8px; top: 24.5%; height: 7%; }
+.device .btn-side.vd { left: -8px; top: 33%; height: 7%; }
+.device .btn-side.pw { right: -8px; top: 26%; height: 10.5%; background: linear-gradient(270deg, #2c2b29, #a19d96 45%, #45433f); }
+.device.small .btn-side { width: 2px; }
+.device.small .btn-side.act, .device.small .btn-side.vu, .device.small .btn-side.vd { left: -7px; }
+.device.small .btn-side.pw { right: -7px; }
+.device .glare { position: absolute; inset: 3.3%; border-radius: 13.2% / 6.1%; pointer-events: none;
+  background: linear-gradient(118deg, rgba(255,255,255,.09) 0, rgba(255,255,255,.025) 30%, rgba(255,255,255,0) 44%); }
+
+/* text summary */
+.ucards .emo { width: 56px; height: 56px; flex: 0 0 56px; border-radius: 12px; display: grid; place-items: center; font-size: 1.8rem; background: linear-gradient(135deg, #dbeafe, #ede9fe); }
+.art-emo { width: 120px; height: 120px; border-radius: 28px; display: grid; place-items: center; font-size: 3.6rem; background: linear-gradient(135deg, #dbeafe, #ede9fe); box-shadow: 0 12px 30px rgba(30,64,175,.15); }
+@media (max-width: 640px) { .art-emo { width: 72px; height: 72px; font-size: 2.2rem; border-radius: 18px; margin-top: 34px; } }
+.ts-hero { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; align-items: end; }
+.ts-hero .device:last-child { transform: translateY(-36px); }
+.summ textarea { width: 100%; min-height: 220px; font: inherit; font-size: .98rem; line-height: 1.55; padding: 14px; border: 1px solid var(--line); border-radius: 14px; background: #fff; resize: vertical; }
+.summ-row { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin-top: 12px; }
+.summ-row .seg2 { display: inline-grid; grid-template-columns: repeat(3, auto); }
+.seg2 button { border: 0; background: transparent; padding: 8px 14px; border-radius: 9px; font: inherit; font-size: .92rem; cursor: pointer; }
+.seg2 button[aria-pressed="true"] { background: #fff; font-weight: 700; box-shadow: 0 1px 4px rgba(0,0,0,.1); }
+.summ-out h3 { color: var(--brand); margin: 6px 0 8px; font-size: 1.05rem; }
+.summ-out ol { padding-left: 20px; }
+.summ-out li { margin: 6px 0; }
+.kw { display: flex; flex-wrap: wrap; gap: 6px; }
+.kw span { background: #fff; border: 1px solid var(--line); border-radius: 999px; padding: 3px 10px; font-size: .88rem; }
+.stats-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; margin-top: 14px; }
+.stats-grid div { background: #fff; border: 1px solid var(--line); border-radius: 14px; padding: 12px; text-align: center; }
+.stats-grid b { display: block; font-size: 1.5rem; color: var(--brand); line-height: 1.2; }
+.stats-grid span { font-size: .8rem; color: var(--muted); }
+.example { background: var(--soft); border-left: 4px solid var(--brand); border-radius: 12px; padding: 14px 16px; margin: 18px 0; }
+.example p { margin: 6px 0 0; }
+@media (max-width: 640px) { .stats-grid { grid-template-columns: repeat(2, 1fr); } }
+.ex-shots.three { grid-template-columns: repeat(3, 1fr); max-width: 820px; margin-left: auto; margin-right: auto; }
+@media (max-width: 760px) { .ex-shots.three { grid-template-columns: 1fr 1fr; } }
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Inicio", "item": "https://summarytext.app/es/"}, {"@type": "ListItem", "position": 2, "name": "Resumidor de textos online gratis"}]}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Resumidor de textos online gratis", "url": "https://summarytext.app/es/resumidor-de-textos/", "applicationCategory": "ProductivityApplication", "operatingSystem": "Any (web browser)", "isAccessibleForFree": true, "inLanguage": "es", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "¿Este resumidor es gratis de verdad?", "acceptedAnswer": {"@type": "Answer", "text": "Sí. La herramienta del navegador es gratuita, no necesita cuenta y no tiene más límite de palabras que el que tu navegador pueda manejar con comodidad."}}, {"@type": "Question", "name": "¿Se sube mi texto a algún sitio?", "acceptedAnswer": {"@type": "Answer", "text": "No. El resumen se hace localmente en tu navegador con JavaScript. El texto se queda en tu dispositivo y desaparece cuando lo borras o cierras la página."}}, {"@type": "Question", "name": "¿Por qué el resumen solo contiene frases de mi texto?", "acceptedAnswer": {"@type": "Answer", "text": "Porque es una herramienta extractiva: ordena y selecciona frases que ya existen en lugar de redactar otras nuevas. Para un resumen nuevo redactado con IA, usa la app Text Summary."}}, {"@type": "Question", "name": "¿Puedo usar el resultado en un trabajo de clase?", "acceptedAnswer": {"@type": "Answer", "text": "Tómalo como ayuda para leer. Si usas las ideas, exprésalas con tus propias palabras, cita la fuente original y sigue las normas de tu centro sobre herramientas de resumen e IA."}}]}</script>
+</head>
+<body>
+<header class="top"><div class="wrap">
+<a class="brand" href="/es/"><img src="/assets/img/icon-64.png" alt="" width="32" height="32">Text Summary</a>
+<nav><a class="hide-sm" href="/es/resumir/">Qué resumir</a>
+<a class="hide-sm" href="/es/para-quien/">Para quién</a>
+<a class="hide-sm" href="/es/guias/">Guías</a>
+<a class="hide-sm" href="/es/resumidor-de-textos/">Resumidor gratis</a>
+<select class="lang" aria-label="Idioma"><option value="/summarizer/">English</option><option value="/de/text-zusammenfassen/">Deutsch</option><option value="/es/resumidor-de-textos/" selected>Español</option><option value="/fr/resumer-un-texte/">Français</option><option value="/tr/metin-ozetleme/">Türkçe</option><option value="/pt/resumir-texto/">Português</option><option value="/it/riassunto-testo/">Italiano</option><option value="/ja/summarizer/">日本語</option></select>
+<a class="get" href="https://apps.apple.com/app/apple-store/id6737719503?ct=web-nav-es&mt=8" rel="noopener">Descargar la app</a>
+</nav></div></header>
+<main>
+<section class="article" data-hero><div class="wrap narrow">
+<div><nav class="crumbs"><a href="/es/">Inicio</a> › Resumidor de textos online gratis</nav>
+<h1>Resumidor de textos online gratis</h1>
+<p class="intro">Pega abajo un artículo, un ensayo o un informe y elige una extensión. La herramienta encuentra las frases que concentran más información y las muestra en su orden original, junto con las palabras clave principales.</p>
+</div>
+</div></section>
+<section class="alt" style="padding:32px 0"><div class="wrap narrow"><div class="tool summ" data-tool data-summ>
+<script type="application/json" class="summ-data">{"sample": "A menudo se ve el sueño como tiempo perdido, algo que se recorta cuando el día se complica. Sin embargo, las horas que pasamos dormidos son de las más productivas para el cuerpo y el cerebro. Mientras dormimos, el cuerpo repara tejidos, equilibra las hormonas y refuerza el sistema inmunitario. Las personas que duermen poco de forma habitual suelen enfermar con más frecuencia y recuperarse más despacio. El cerebro también trabaja. Durante el sueño ordena las experiencias del día, refuerza algunos recuerdos y deja que otros se borren. Por eso los estudiantes que duermen bien después de estudiar suelen recordar más que quienes se quedan despiertos hasta tarde repasando a última hora. El sueño también nos ayuda a regular las emociones. Después de una noche corta, los problemas pequeños parecen más grandes y la paciencia se agota antes. La mayoría de los adultos necesita entre siete y nueve horas de sueño por noche, y los adolescentes y los niños necesitan más. La calidad importa tanto como la cantidad. Despertarse muchas veces o acostarse a horas muy distintas cada día puede dejar a una persona cansada incluso después de pasar muchas horas en la cama. Algunos hábitos sencillos marcan la diferencia. Mantener un horario regular, también los fines de semana, ayuda al reloj interno del cuerpo. Un dormitorio oscuro, silencioso y fresco facilita conciliar el sueño. Limitar la cafeína por la tarde y dejar las pantallas antes de acostarse también puede ayudar. Dormir no es un lujo ni una señal de pereza. Es una necesidad básica, como la comida y el agua, y protegerla es una de las formas más sencillas de mejorar a la vez la salud, el estado de ánimo y el aprendizaje.", "result": "Frases clave", "keywords": "Palabras clave", "stats": "{n} de {total} frases · {pct}% del original", "empty": "Pega al menos 3 frases.", "copy": "Copiar", "copied": "Copiado"}</script>
+<textarea aria-label="Pega o escribe el texto que quieres resumir..." placeholder="Pega o escribe el texto que quieres resumir..."></textarea>
+<div class="summ-row"><span style="font-weight:600;font-size:.92rem">Extensión del resumen</span>
+<div class="seg2"><button type="button" data-len="0.2" aria-pressed="false">Corto</button><button type="button" data-len="0.35" aria-pressed="true">Medio</button><button type="button" data-len="0.5" aria-pressed="false">Largo</button></div></div>
+<div class="ctas" style="margin-top:14px"><button type="button" class="btn btn-primary" data-go>Resumir</button>
+<button type="button" class="btn btn-ghost" data-sample>Probar con un texto de ejemplo</button>
+<button type="button" class="btn btn-ghost" data-clear>Borrar</button></div>
+<div class="result summ-out" data-out aria-live="polite" hidden></div>
+<p style="font-size:.85rem;color:var(--muted);margin-top:10px">Esta herramienta elige las frases más importantes que ya existen en tu texto; la app Text Summary redacta un resumen nuevo con IA, con otras palabras, una idea clave («Highlight») y palabras clave («Keywords»).</p>
+<div class="upsell"><strong>¿Quieres un resumen nuevo hecho con IA, con idea clave y palabras clave? Pega tu texto en Text Summary en iPhone o iPad.</strong><a class="btn btn-primary" href="https://apps.apple.com/app/apple-store/id6737719503?ct=web-t1-es&mt=8" rel="noopener">Resume con la app</a><div class="qr-mini"><img src="/assets/img/qr.svg" alt="QR code" width="72" height="72" loading="lazy"><span>Escanea para descargar la app</span></div></div>
+</div></div></section>
+<section style="padding-top:24px"><div class="wrap narrow prose">
+<h2>Cómo funciona este resumidor</h2>
+<p>Es un resumidor <b>extractivo</b>: no redacta nada nuevo. Divide tu texto en frases, cuenta qué palabras con significado aparecen con más frecuencia (sin tener en cuenta palabras muy comunes como «el», «y» o «es») y puntúa cada frase según cuántas de esas palabras importantes contiene. Las frases con mayor puntuación se conservan y se muestran en el mismo orden que en el original, para que el resultado siga una secuencia lógica.</p>
+<p>La opción de extensión decide cuántas frases se quedan. <b>Corto</b> conserva solo las más fuertes, <b>Medio</b> mantiene algo más de contexto y <b>Largo</b> se acerca a una versión condensada de todo el texto. Todo se ejecuta en tu navegador con JavaScript: tu texto nunca se envía a un servidor.</p>
+<h2>Cuándo basta con un resumen extractivo</h2>
+<ul>
+<li><b>Para leer por encima</b>: quieres saber si merece la pena leer entero un artículo largo.</li>
+<li><b>Con textos bien estructurados</b>: noticias, informes y apartados de libros de texto en los que cada párrafo tiene una frase temática clara.</li>
+<li><b>Para citar con exactitud</b>: como las frases se copian literalmente, puedes encontrarlas en la fuente y citarlas.</li>
+<li><b>Para encontrar palabras clave</b>: la lista muestra qué términos dominan el texto, algo útil para tus apuntes y tus búsquedas.</li>
+</ul>
+<h2>Cuándo conviene una reescritura con IA</h2>
+<p>Los resúmenes extractivos tienen límites. Una frase sacada de contexto puede empezar con «Esto» o «Sin embargo» y referirse a algo que se ha recortado. Las ideas importantes repartidas en varias frases pueden perderse, y un texto lleno de ejemplos puede dejar fuera del resultado su argumento principal. Si necesitas un párrafo fluido con otras palabras, una sola idea clave o el resumen de un material poco ordenado, como apuntes o transcripciones, un resumen <b>abstractivo</b> redactado por IA suele leerse mejor. Eso es lo que hace la app Text Summary en iPhone y iPad: devuelve un resumen («Summary»), una idea clave («Highlight») y palabras clave («Keywords»).</p>
+<h2>Consejos para obtener mejores resultados</h2>
+<ol>
+<li>Pega solo el cuerpo del texto. Quita antes menús, pies de foto, anuncios, bibliografía y comentarios.</li>
+<li>Dale suficiente material. Un texto muy corto tiene poco que condensar; funciona mejor a partir de unos cuantos párrafos.</li>
+<li>Prueba más de una extensión. Si el resultado corto da saltos, cambia a Medio para tener más contexto.</li>
+<li>Lee el resultado con espíritu crítico. Una frase puede puntuar alto porque repite una palabra clave, no porque sea la más importante.</li>
+<li>Comprueba cifras, nombres y citas con la fuente antes de usarlos, y cita el original, no el resumen.</li>
+<li>Si tienes que redactar tu propio resumen para clase, usa las frases clave como mapa y después expresa las ideas con tus propias palabras.</li>
+</ol>
+<div class="inline-cta"><p>¿Quieres un resumen nuevo hecho con IA, con idea clave y palabras clave? Pega tu texto en Text Summary en iPhone o iPad.</p><a class="btn btn-primary" href="https://apps.apple.com/app/apple-store/id6737719503?ct=web-inline-es-resumidor-de-textos&mt=8" rel="noopener">Resume con la app</a></div>
+<p class="note-box">Los resúmenes, ya los escribas tú, una herramienta del navegador o una IA, son ayudas para entender un texto. Pueden perder matices o equivocarse en detalles, así que comprueba los datos, cifras y citas importantes con el original, cita la fuente original y sigue las normas de tu centro de estudios o de tu empresa sobre IA e integridad académica.</p>
+<div id="faq"><h2>Preguntas frecuentes</h2><div class="faq"><details><summary>¿Este resumidor es gratis de verdad?</summary><p>Sí. La herramienta del navegador es gratuita, no necesita cuenta y no tiene más límite de palabras que el que tu navegador pueda manejar con comodidad.</p></details><details><summary>¿Se sube mi texto a algún sitio?</summary><p>No. El resumen se hace localmente en tu navegador con JavaScript. El texto se queda en tu dispositivo y desaparece cuando lo borras o cierras la página.</p></details><details><summary>¿Por qué el resumen solo contiene frases de mi texto?</summary><p>Porque es una herramienta extractiva: ordena y selecciona frases que ya existen en lugar de redactar otras nuevas. Para un resumen nuevo redactado con IA, usa la app Text Summary.</p></details><details><summary>¿Puedo usar el resultado en un trabajo de clase?</summary><p>Tómalo como ayuda para leer. Si usas las ideas, exprésalas con tus propias palabras, cita la fuente original y sigue las normas de tu centro sobre herramientas de resumen e IA.</p></details></div></div>
+</div></section>
+<section class="alt"><div class="wrap"><h2>Qué puedes resumir</h2><div style="margin-top:20px"><div class="ucards"><a href="/es/resumir/articulo/"><span class="emo" aria-hidden="true">📰</span><span>Cómo resumir un artículo<span>Aprende a resumir un artículo en cinco pasos: encuentra la tesis, ordena las…</span></span></a><a href="/es/resumir/articulo-cientifico/"><span class="emo" aria-hidden="true">🔬</span><span>Cómo resumir un artículo científico<span>Cómo resumir un artículo científico o de revista: léelo en el orden adecuado,…</span></span></a><a href="/es/resumir/capitulo-de-libro/"><span class="emo" aria-hidden="true">📖</span><span>Cómo resumir un capítulo de un libro<span>Cómo hacer el resumen de un capítulo de un libro para clase o para estudiar:…</span></span></a><a href="/es/resumir/ensayo/"><span class="emo" aria-hidden="true">✍️</span><span>Cómo resumir un ensayo<span>Cómo resumir un ensayo con claridad: identifica la tesis, sigue cada argumento,…</span></span></a><a href="/es/resumir/noticia/"><span class="emo" aria-hidden="true">🗞️</span><span>Cómo resumir una noticia<span>Cómo resumir una noticia en dos o tres frases con las 5 W y la pirámide…</span></span></a><a href="/es/resumir/correo-electronico/"><span class="emo" aria-hidden="true">📧</span><span>Cómo resumir un correo electrónico o un hilo de correos<span>Cómo resumir un correo largo o un hilo de respuestas caótico: decisiones,…</span></span></a><a href="/es/resumir/notas-de-reunion/"><span class="emo" aria-hidden="true">🗒️</span><span>Cómo resumir las notas de una reunión<span>Convierte notas de reunión desordenadas en un resumen claro: decisiones,…</span></span></a><a href="/es/resumir/informe/"><span class="emo" aria-hidden="true">📊</span><span>Cómo resumir un informe<span>Cómo resumir un informe técnico o de empresa y redactar un resumen ejecutivo:…</span></span></a><a href="/es/resumir/apuntes-de-clase/"><span class="emo" aria-hidden="true">🎓</span><span>Cómo resumir apuntes de clase<span>Cómo resumir tus apuntes de clase para repasar: cuándo hacerlo, qué conservar,…</span></span></a><a href="/es/resumir/terminos-y-condiciones/"><span class="emo" aria-hidden="true">📜</span><span>Cómo leer y resumir términos y condiciones<span>Consejos para leer y resumir términos y condiciones o políticas de privacidad:…</span></span></a></div></div></div></section>
+<section><div class="wrap"><div class="cta-band">
+<h2>Lee menos, entiende más</h2><p>Descarga Text Summary en el App Store y convierte tu próximo artículo, informe o capítulo largo en un resumen claro, una idea clave y palabras clave.</p>
+<div class="ctas"><div class="badges"><a class="badge" href="https://apps.apple.com/app/apple-store/id6737719503?ct=web-bottom-es-resumidor-de-textos&mt=8" rel="noopener"><img src="/assets/img/app-store-es-es.svg" alt="Download on the App Store" height="54" style="height:54px;width:auto"></a></div><a class="btn btn-ghost" href="/es/">Volver</a></div>
+</div></div></section>
+</main>
+<footer><div class="wrap cols">
+<div><div class="h">La app</div><ul>
+<li><a href="https://apps.apple.com/app/apple-store/id6737719503?ct=web-footer-es&mt=8" rel="noopener">App Store</a></li>
+<li><a href="/es/resumidor-de-textos/">Resumidor de textos online gratis</a></li>
+<li><a href="/es/contador-de-palabras/">Contador de palabras y tiempo de lectura</a></li></ul>
+<div class="h" style="margin-top:14px">Idioma</div><ul><li><a href="/" hreflang="en">English</a></li><li><a href="/de/" hreflang="de">Deutsch</a></li><li><a href="/es/" hreflang="es">Español</a></li><li><a href="/fr/" hreflang="fr">Français</a></li><li><a href="/tr/" hreflang="tr">Türkçe</a></li><li><a href="/pt/" hreflang="pt">Português</a></li><li><a href="/it/" hreflang="it">Italiano</a></li><li><a href="/ja/" hreflang="ja">日本語</a></li></ul></div>
+<div><div class="h">Resumir</div><ul><li><a href="/es/resumir/articulo/">Cómo resumir un artículo</a></li><li><a href="/es/resumir/articulo-cientifico/">Cómo resumir un artículo científico</a></li><li><a href="/es/resumir/capitulo-de-libro/">Cómo resumir un capítulo de un libro</a></li><li><a href="/es/resumir/ensayo/">Cómo resumir un ensayo</a></li><li><a href="/es/resumir/noticia/">Cómo resumir una noticia</a></li><li><a href="/es/resumir/correo-electronico/">Cómo resumir un correo electrónico o un hilo de correos</a></li><li><a href="/es/resumir/notas-de-reunion/">Cómo resumir las notas de una reunión</a></li><li><a href="/es/resumir/informe/">Cómo resumir un informe</a></li><li><a href="/es/resumir/apuntes-de-clase/">Cómo resumir apuntes de clase</a></li><li><a href="/es/resumir/terminos-y-condiciones/">Cómo leer y resumir términos y condiciones</a></li></ul></div>
+<div><div class="h">Más</div><ul><li><a href="/es/para-quien/estudiantes/">Resúmenes para estudiantes</a></li><li><a href="/es/para-quien/investigadores/">Resúmenes para investigadores</a></li><li><a href="/es/para-quien/profesionales/">Resúmenes para profesionales</a></li><li><a href="/es/para-quien/escritores/">Resúmenes para escritores</a></li><li><a href="/es/para-quien/docentes/">Resúmenes para docentes</a></li><li><a href="/es/para-quien/estudiantes-de-idiomas/">Resúmenes para estudiantes de idiomas</a></li><li><a href="/es/guias/como-hacer-un-resumen/">Cómo hacer un resumen</a></li><li><a href="/es/guias/diferencia-entre-resumen-y-parafrasis/">Diferencia entre resumen y paráfrasis (y cita)</a></li><li><a href="/es/guias/extension-de-un-resumen/">¿Cuánto debe ocupar un resumen?</a></li><li><a href="/es/guias/resumen-extractivo-vs-abstractivo/">Resumen extractivo vs abstractivo</a></li><li><a href="/es/guias/como-encontrar-palabras-clave/">Cómo encontrar las palabras clave de un texto</a></li><li><a href="/es/guias/como-escribir-un-abstract/">Cómo escribir un abstract</a></li><li><a href="/es/guias/que-significa-tldr/">¿Qué significa TL;DR?</a></li><li><a href="/es/guias/metodos-para-tomar-apuntes/">Métodos para tomar apuntes: comparativa</a></li><li><a href="/es/guias/revisar-resumenes-con-ia/">Cómo revisar un resumen hecho con IA</a></li><li><a href="/es/guias/resumir-sin-plagiar/">Cómo resumir sin plagiar</a></li></ul></div>
+<div><div class="h">Legal</div><ul>
+<li><a href="https://sites.google.com/view/text-summary-privacy-policy" rel="noopener">Política de privacidad</a></li>
+<li><a href="https://sites.google.com/view/text-summary" rel="noopener">Soporte</a></li>
+<li><a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" rel="noopener">Terms of Use (EULA)</a></li></ul>
+<p style="margin-top:12px">© 2026 Text Summary</p>
+<p style="margin-top:8px;max-width:260px;font-size:.82rem">Los resúmenes, ya los escribas tú, una herramienta del navegador o una IA, son ayudas para entender un texto. Pueden perder matices o equivocarse en detalles, así que comprueba los datos, cifras y citas importantes con el original, cita la fuente original y sigue las normas de tu centro de estudios o de tu empresa sobre IA e integridad académica.</p></div>
+</div></footer>
+<div class="sticky-cta"><a class="btn btn-primary" href="https://apps.apple.com/app/apple-store/id6737719503?ct=web-sticky-es-resumidor-de-textos&mt=8" rel="noopener">Resume con la app</a></div>
+<script src="/assets/site.js?v=cd3d4624" defer></script><script src="/assets/tools.js?v=ab4e232e" defer></script>
+</body>
+</html>
