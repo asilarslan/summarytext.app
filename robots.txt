@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://summarytext.app/sitemap.xml
